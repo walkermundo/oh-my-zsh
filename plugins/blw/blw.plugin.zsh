@@ -41,7 +41,7 @@ then
   PATH="${PATH}:${HOME}/.dotnet/tools"
 fi
 
-if [[ -f "${HOME}/.local/bin" ]]
+if [[ -d "${HOME}/.local/bin" ]]
 then
 	PATH="${PATH}:${HOME}/.local/bin"
 fi
